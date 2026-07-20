@@ -28,12 +28,8 @@ Notes
 - The script's `main()` currently uses hardcoded absolute paths; edit `main()` or call `embed()` / `extract()` from an interactive session with your own paths.
 - Output uses PNG to avoid lossy compression. Use PNG for roundtrip safety.
 
-Recommended next steps
-- Add CLI (argparse) to choose embed/extract and supply message/file paths.
-- Add capacity check, input validation and optional encryption before embedding.
 
-License
-- Small demo, no license attached. Add one if you plan to publish.
+command for embed :  python steganography.py embed --in "my photo.jpeg" --out "encoded.png" --message "This is my secret message by Shivanshu singh"
 
-Contact
-- Put your name/email here if you want to publish the repo.
+command for embed :  python steganography.py extract --in "encoded.png" --length 44
+
